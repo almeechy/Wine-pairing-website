@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mexican Cuisine Wine Pairings - WinePair</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>WinePair</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="mexican.html" class="nav-link active">Mexican</a>
+                </li>
+                <li class="nav-item">
+                    <a href="asian.html" class="nav-link">Asian</a>
+                </li>
+                <li class="nav-item">
+                    <a href="italian.html" class="nav-link">Italian</a>
+                </li>
+                <li class="nav-item">
+                    <a href="french.html" class="nav-link">French</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cuisine Hero -->
+    <section class="cuisine-hero">
+        <div class="container">
+            <h1>Mexican Cuisine</h1>
+            <p>Bold, spicy flavors that demand the perfect wine companion. From tacos to mole, discover wines that enhance every Mexican dish.</p>
+        </div>
+    </section>
+
+    <!-- Ad Banner -->
+    <section class="ad-banner">
+        <div class="ad-container">
+            <div class="ad-placeholder">
+                <i class="fas fa-wine-bottle"></i>
+                <p>Premium Mexican Wine Collection</p>
+                <small>Sponsored by VinoMex</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-container">
+                <input type="text" id="search-pairings" placeholder="Search for specific dishes or wines...">
+                <i class="fas fa-search"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pairings Section -->
+    <section class="pairings-section">
+        <div class="container">
+            <h2>Mexican Wine Pairings</h2>
+            
+            <!-- Content Ad -->
+            <div class="content-ad">
+                <h4>Discover Authentic Mexican Wines</h4>
+                <p>From Baja California to Valle de Guadalupe, explore Mexico's finest wine regions</p>
+                <button class="ad-btn">Shop Mexican Wines</button>
+            </div>
+
+            <div class="pairing-grid">
+                <!-- Tacos -->
+                <div class="pairing-card">
+                    <div class="food-item">
+                        <div class="food-icon">
+                            <i class="fas fa-pepper-hot"></i>
+                        </div>
+                        <div class="food-info">
+                            <h3>Street Tacos</h3>
+                            <p>Spicy, flavorful tacos with various fillings</p>
+                        </div>
+                    </div>
+                    <div class="wine-recommendations">
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Sauvignon Blanc</div>
+                                <div class="wine-type">Crisp, citrusy white</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Gewürztraminer</div>
+                                <div class="wine-type">Aromatic, slightly sweet</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mole -->
+                <div class="pairing-card">
+                    <div class="food-item">
+                        <div class="food-icon">
+                            <i class="fas fa-bowl-food"></i>
+                        </div>
+                        <div class="food-info">
+                            <h3>Mole Poblano</h3>
+                            <p>Rich, complex sauce with chocolate and spices</p>
+                        </div>
+                    </div>
+                    <div class="wine-recommendations">
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Tempranillo</div>
+                                <div class="wine-type">Full-bodied red with spice notes</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Malbec</div>
+                                <div class="wine-type">Bold, fruity red wine</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enchiladas -->
+                <div class="pairing-card">
+                    <div class="food-item">
+                        <div class="food-icon">
+                            <i class="fas fa-cheese"></i>
+                        </div>
+                        <div class="food-info">
+                            <h3>Enchiladas</h3>
+                            <p>Cheesy, saucy rolled tortillas</p>
+                        </div>
+                    </div>
+                    <div class="wine-recommendations">
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Chardonnay</div>
+                                <div class="wine-type">Buttery, oaked white</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">☆</span>
+                            </div>
+                        </div>
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Pinot Noir</div>
+                                <div class="wine-type">Light, fruity red</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ceviche -->
+                <div class="pairing-card">
+                    <div class="food-item">
+                        <div class="food-icon">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                        <div class="food-info">
+                            <h3>Ceviche</h3>
+                            <p>Fresh fish cured in citrus juices</p>
+                        </div>
+                    </div>
+                    <div class="wine-recommendations">
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Albariño</div>
+                                <div class="wine-type">Crisp, mineral white</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Verdejo</div>
+                                <div class="wine-type">Fresh, herbaceous white</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chiles Rellenos -->
+                <div class="pairing-card">
+                    <div class="food-item">
+                        <div class="food-icon">
+                            <i class="fas fa-pepper-hot"></i>
+                        </div>
+                        <div class="food-info">
+                            <h3>Chiles Rellenos</h3>
+                            <p>Stuffed peppers with cheese or meat</p>
+                        </div>
+                    </div>
+                    <div class="wine-recommendations">
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Riesling</div>
+                                <div class="wine-type">Off-dry, aromatic white</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Grenache</div>
+                                <div class="wine-type">Fruity, medium-bodied red</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tamales -->
+                <div class="pairing-card">
+                    <div class="food-item">
+                        <div class="food-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <div class="food-info">
+                            <h3>Tamales</h3>
+                            <p>Steamed masa with various fillings</p>
+                        </div>
+                    </div>
+                    <div class="wine-recommendations">
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Chenin Blanc</div>
+                                <div class="wine-type">Versatile, food-friendly white</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">☆</span>
+                            </div>
+                        </div>
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Zinfandel</div>
+                                <div class="wine-type">Bold, spicy red</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar Ad -->
+            <div class="content-ad">
+                <h4>Mexican Wine Regions Guide</h4>
+                <p>Explore Baja California, Valle de Guadalupe, and more</p>
+                <button class="ad-btn">Download Guide</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>WinePair</h3>
+                    <p>Your guide to perfect wine and food pairings</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="mexican.html">Mexican Cuisine</a></li>
+                        <li><a href="asian.html">Asian Cuisine</a></li>
+                        <li><a href="italian.html">Italian Cuisine</a></li>
+                        <li><a href="french.html">French Cuisine</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Wine Basics</a></li>
+                        <li><a href="#">Food Pairing Guide</a></li>
+                        <li><a href="#">Wine Regions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WinePair. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Italian Cuisine Wine Pairings - WinePair</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>WinePair</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="mexican.html" class="nav-link">Mexican</a>
+                </li>
+                <li class="nav-item">
+                    <a href="asian.html" class="nav-link">Asian</a>
+                </li>
+                <li class="nav-item">
+                    <a href="italian.html" class="nav-link active">Italian</a>
+                </li>
+                <li class="nav-item">
+                    <a href="french.html" class="nav-link">French</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cuisine Hero -->
+    <section class="cuisine-hero">
+        <div class="container">
+            <h1>Italian Cuisine</h1>
+            <p>From rustic pasta dishes to elegant risottos, Italian cuisine pairs beautifully with regional wines that complement each dish's unique character.</p>
+        </div>
+    </section>
+
+    <!-- Ad Banner -->
+    <section class="ad-banner">
+        <div class="ad-container">
+            <div class="ad-placeholder">
+                <i class="fas fa-wine-bottle"></i>
+                <p>Authentic Italian Wine Collection</p>
+                <small>Sponsored by Vino Italiano</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-container">
+                <input type="text" id="search-pairings" placeholder="Search for specific dishes or wines...">
+                <i class="fas fa-search"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pairings Section -->
+    <section class="pairings-section">
+        <div class="container">
+            <h2>Italian Wine Pairings</h2>
+            
+            <!-- Content Ad -->
+            <div class="content-ad">
+                <h4>Discover Italian Wine Regions</h4>
+                <p>From Tuscany to Piedmont, explore Italy's finest wine regions</p>
+                <button class="ad-btn">Shop Italian Wines</button>
+            </div>
+
+            <div class="pairing-grid">
+                <!-- Pizza -->
+                <div class="pairing-card">
+                    <div class="food-item">
+                        <div class="food-icon">
+                            <i class="fas fa-pizza-slice"></i>
+                        </div>
+                        <div class="food-info">
+                            <h3>Pizza Margherita</h3>
+                            <p>Classic tomato, mozzarella, and basil</p>
+                        </div>
+                    </div>
+                    <div class="wine-recommendations">
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Chianti Classico</div>
+                                <div class="wine-type">Sangiovese-based red from Tuscany</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Lambrusco</div>
+                                <div class="wine-type">Sparkling red from Emilia-Romagna</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pasta Carbonara -->
+                <div class="pairing-card">
+                    <div class="food-item">
+                        <div class="food-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div class="food-info">
+                            <h3>Pasta Carbonara</h3>
+                            <p>Rich pasta with eggs, cheese, and pancetta</p>
+                        </div>
+                    </div>
+                    <div class="wine-recommendations">
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Pinot Grigio</div>
+                                <div class="wine-type">Crisp, dry white from Veneto</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Soave</div>
+                                <div class="wine-type">Light, mineral white</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Risotto -->
+                <div class="pairing-card">
+                    <div class="food-item">
+                        <div class="food-icon">
+                            <i class="fas fa-bowl-food"></i>
+                        </div>
+                        <div class="food-info">
+                            <h3>Risotto</h3>
+                            <p>Creamy rice dish with various ingredients</p>
+                        </div>
+                    </div>
+                    <div class="wine-recommendations">
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Barolo</div>
+                                <div class="wine-type">Full-bodied red from Piedmont</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Gavi</div>
+                                <div class="wine-type">Crisp white from Piedmont</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Osso Buco -->
+                <div class="pairing-card">
+                    <div class="food-item">
+                        <div class="food-icon">
+                            <i class="fas fa-drumstick-bite"></i>
+                        </div>
+                        <div class="food-info">
+                            <h3>Osso Buco</h3>
+                            <p>Braised veal shanks with vegetables</p>
+                        </div>
+                    </div>
+                    <div class="wine-recommendations">
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Barbaresco</div>
+                                <div class="wine-type">Elegant Nebbiolo from Piedmont</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Brunello di Montalcino</div>
+                                <div class="wine-type">Powerful Sangiovese from Tuscany</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Seafood Pasta -->
+                <div class="pairing-card">
+                    <div class="food-item">
+                        <div class="food-icon">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                        <div class="food-info">
+                            <h3>Seafood Pasta</h3>
+                            <p>Pasta with fresh seafood and light sauces</p>
+                        </div>
+                    </div>
+                    <div class="wine-recommendations">
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Vermentino</div>
+                                <div class="wine-type">Crisp, mineral white from Sardinia</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Falanghina</div>
+                                <div class="wine-type">Aromatic white from Campania</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tiramisu -->
+                <div class="pairing-card">
+                    <div class="food-item">
+                        <div class="food-icon">
+                            <i class="fas fa-birthday-cake"></i>
+                        </div>
+                        <div class="food-info">
+                            <h3>Tiramisu</h3>
+                            <p>Classic coffee-flavored dessert</p>
+                        </div>
+                    </div>
+                    <div class="wine-recommendations">
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Vin Santo</div>
+                                <div class="wine-type">Sweet dessert wine from Tuscany</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                        <div class="wine-item">
+                            <div>
+                                <div class="wine-name">Moscato d'Asti</div>
+                                <div class="wine-type">Light, sweet sparkling wine</div>
+                            </div>
+                            <div class="wine-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar Ad -->
+            <div class="content-ad">
+                <h4>Italian Wine Regions Guide</h4>
+                <p>Explore Tuscany, Piedmont, Veneto, and more</p>
+                <button class="ad-btn">Download Guide</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>WinePair</h3>
+                    <p>Your guide to perfect wine and food pairings</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="mexican.html">Mexican Cuisine</a></li>
+                        <li><a href="asian.html">Asian Cuisine</a></li>
+                        <li><a href="italian.html">Italian Cuisine</a></li>
+                        <li><a href="french.html">French Cuisine</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Wine Basics</a></li>
+                        <li><a href="#">Food Pairing Guide</a></li>
+                        <li><a href="#">Wine Regions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WinePair. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WinePair - Perfect Wine & Food Pairings</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>WinePair</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="mexican.html" class="nav-link">Mexican</a>
+                </li>
+                <li class="nav-item">
+                    <a href="asian.html" class="nav-link">Asian</a>
+                </li>
+                <li class="nav-item">
+                    <a href="italian.html" class="nav-link">Italian</a>
+                </li>
+                <li class="nav-item">
+                    <a href="french.html" class="nav-link">French</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Your Perfect Wine Pairing</h1>
+            <p>Discover the art of wine and food pairing with expert recommendations for every cuisine</p>
+            <div class="hero-buttons">
+                <a href="#cuisines" class="btn btn-primary">Explore Cuisines</a>
+                <a href="#how-it-works" class="btn btn-secondary">How It Works</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="wine-glass-animation">
+                <i class="fas fa-wine-glass-alt"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ad Banner -->
+    <section class="ad-banner">
+        <div class="ad-container">
+            <div class="ad-placeholder">
+                <i class="fas fa-ad"></i>
+                <p>Premium Wine Shop Advertisement</p>
+                <small>Sponsored Content</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2>How WinePair Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Choose Your Cuisine</h3>
+                    <p>Select from our curated collection of world cuisines</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Find Your Dish</h3>
+                    <p>Browse specific dishes and their flavor profiles</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-wine-bottle"></i>
+                    </div>
+                    <h3>Get Recommendations</h3>
+                    <p>Receive expert wine pairing suggestions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cuisine Sections -->
+    <section id="cuisines" class="cuisines">
+        <div class="container">
+            <h2>Explore World Cuisines</h2>
+            <div class="cuisine-grid">
+                <div class="cuisine-card" onclick="location.href='mexican.html'">
+                    <div class="cuisine-image">
+                        <i class="fas fa-pepper-hot"></i>
+                    </div>
+                    <h3>Mexican</h3>
+                    <p>Spicy, bold flavors that need the right wine balance</p>
+                    <div class="wine-count">12 Pairings</div>
+                </div>
+                <div class="cuisine-card" onclick="location.href='asian.html'">
+                    <div class="cuisine-image">
+                        <i class="fas fa-bowl-food"></i>
+                    </div>
+                    <h3>Asian</h3>
+                    <p>Complex umami and delicate flavors from across Asia</p>
+                    <div class="wine-count">15 Pairings</div>
+                </div>
+                <div class="cuisine-card" onclick="location.href='italian.html'">
+                    <div class="cuisine-image">
+                        <i class="fas fa-pizza-slice"></i>
+                    </div>
+                    <h3>Italian</h3>
+                    <p>Classic Mediterranean pairings with regional wines</p>
+                    <div class="wine-count">18 Pairings</div>
+                </div>
+                <div class="cuisine-card" onclick="location.href='french.html'">
+                    <div class="cuisine-image">
+                        <i class="fas fa-cheese"></i>
+                    </div>
+                    <h3>French</h3>
+                    <p>Sophisticated French cuisine and wine traditions</p>
+                    <div class="wine-count">20 Pairings</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sidebar Ad -->
+    <aside class="sidebar-ad">
+        <div class="ad-content">
+            <h4>Wine Subscription Box</h4>
+            <p>Get curated wines delivered monthly</p>
+            <button class="ad-btn">Learn More</button>
+        </div>
+    </aside>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Get weekly wine pairing tips and new recommendations</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>WinePair</h3>
+                    <p>Your guide to perfect wine and food pairings</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="mexican.html">Mexican Cuisine</a></li>
+                        <li><a href="asian.html">Asian Cuisine</a></li>
+                        <li><a href="italian.html">Italian Cuisine</a></li>
+                        <li><a href="french.html">French Cuisine</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Wine Basics</a></li>
+                        <li><a href="#">Food Pairing Guide</a></li>
+                        <li><a href="#">Wine Regions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WinePair. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
